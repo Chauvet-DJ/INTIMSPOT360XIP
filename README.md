@@ -1,4 +1,4 @@
-# FIXTURE NAME HERE  
+# INTIMIDATOR SPOT 360X IP 
 ## Software Versions
 
 
